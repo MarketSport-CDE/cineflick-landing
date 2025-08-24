@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CineFlick – Assista TUDO pagando MENOS</title>
+  <meta name="description" content="Pague menos e assista todos os seus filmes e séries favoritos em um só lugar. Oferta por tempo limitado." />
+  <!-- PIXEL/ANALYTICS: cole seu pixel aqui (Meta/Google/TikTok) -->
+  <style>
+    :root{--bg:#0b0b0f;--fg:#ffffff;--muted:#a1a1aa;--brand:#22c55e;--accent:#ef4444;--card:#15151b}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;background:var(--bg);color:var(--fg)}
+    .wrap{max-width:1100px;margin:0 auto;padding:20px}
+    .hero{display:grid;gap:20px;align-items:center;padding:24px;border-radius:18px;background:linear-gradient(135deg,#161621,#0b0b0f)}
+    .hero h1{font-size:clamp(28px,4.5vw,52px);line-height:1.1;margin:0 0 10px}
+    .hero p{font-size:clamp(16px,2.5vw,20px);color:var(--muted);margin:0 0 18px}
+    .badges{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+    .badge{background:#1f1f27;color:#fff;border:1px solid #2a2a35;padding:8px 12px;border-radius:999px;font-size:13px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{appearance:none;border:0;border-radius:12px;padding:14px 18px;font-weight:700;cursor:pointer;text-decoration:none}
+    .btn-primary{background:var(--brand);color:#08120c}
+    .btn-secondary{background:transparent;color:#fff;border:1px solid #2a2a35}
+    .grid{display:grid;gap:16px;margin:28px 0}
+    @media(min-width:900px){.grid{grid-template-columns:1.2fr .8fr}}
+    .card{background:var(--card);border:1px solid #262633;border-radius:16px;padding:18px}
+    .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .kpi div{background:#101018;border:1px solid #232334;border-radius:12px;padding:12px;text-align:center}
+    .kpi .n{font-size:22px;font-weight:800}
+    .check{display:flex;gap:10px;align-items:flex-start;margin:8px 0}
+    .check svg{flex:0 0 auto}
+    .timer{display:flex;gap:10px}
+    .time{background:#101018;border:1px solid #232334;border-radius:10px;padding:10px 12px;text-align:center}
+    footer{opacity:.8;text-align:center;font-size:12px;margin:24px 0}
+    .disclaimer{font-size:12px;color:#9ca3af;margin-top:8px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Pague <span style="color:var(--brand)">MENOS</span> e assista <span style="color:var(--brand)">TUDO</span> em um só lugar</h1>
+      <p>Chega de pagar caro em vários streamings. Com a CineFlick você economiza e ainda tem acesso aos seus filmes e séries favoritos em um único app.</p>
+      <div class="badges">
+        <span class="badge">Instala em minutos</span>
+        <span class="badge">Suporte dedicado</span>
+        <span class="badge">Alta estabilidade</span>
+        <span class="badge">Sem burocracia</span>
+      </div>
+      <div class="cta">
+        <!-- SUBSTITUA href PELO SEU LINK DE AFILIADO -->
+        <a class="btn btn-primary" href="SUA_URL_AFILIADO" target="_blank" rel="noopener">Quero meu acesso agora</a>
+        <a class="btn btn-secondary" href="#como-funciona">Como funciona</a>
+      </div>
+      <div class="disclaimer">Oferta promocional por tempo limitado.</div>
+    </section>
+
+    <div class="grid">
+      <section id="como-funciona" class="card">
+        <h2>Como funciona</h2>
+        <div class="check">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <p>Escolha seu plano e crie sua conta em poucos cliques.</p>
+        </div>
+        <div class="check">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <p>Receba instruções passo a passo para instalar no celular/TV.</p>
+        </div>
+        <div class="check">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <p>Comece a assistir com qualidade e estabilidade.</p>
+        </div>
+        <div class="cta" style="margin-top:10px">
+          <a class="btn btn-primary" href="SUA_URL_AFILIADO" target="_blank" rel="noopener">Assinar agora</a>
+        </div>
+      </section>
+      <aside class="card">
+        <h3>Oferta expira em</h3>
+        <div class="timer">
+          <div class="time"><div id="d">00</div><small>dias</small></div>
+          <div class="time"><div id="h">00</div><small>horas</small></div>
+          <div class="time"><div id="m">00</div><small>min</small></div>
+          <div class="time"><div id="s">00</div><small>seg</small></div>
+        </div>
+        <p style="margin-top:10px;color:var(--muted)">Ative agora e bloqueie o preço promocional.</p>
+      </aside>
+    </div>
+
+    <section class="card">
+      <h2>Por que a CineFlick?</h2>
+      <div class="kpi">
+        <div><div class="n">R$</div><small>Economia mensal</small></div>
+        <div><div class="n">Minutos</div><small>Instalação rápida</small></div>
+        <div><div class="n">24/7</div><small>Suporte dedicado</small></div>
+      </div>
+      <div class="cta" style="margin-top:14px">
+        <a class="btn btn-primary" href="SUA_URL_AFILIADO" target="_blank" rel="noopener">Garantir meu acesso</a>
+      </div>
+      <p class="disclaimer">*Conteúdo sujeito a disponibilidade do provedor.</p>
+    </section>
+
+    <footer>© 2025 – Página de Afiliado não-oficial. Marcas pertencem aos seus respectivos donos.</footer>
+  </div>
+  <script>
+    // Countdown 24h
+    const end = Date.now() + 24*60*60*1000;
+    const $ = s=>document.querySelector(s);
+    const pad = n=>String(n).padStart(2,'0');
+    setInterval(()=>{
+      const t = Math.max(0, end - Date.now());
+      const d=Math.floor(t/86400000),h=Math.floor(t%86400000/3600000),m=Math.floor(t%3600000/60000),s=Math.floor(t%60000/1000);
+      document.getElementById('d').textContent=pad(d);
+      document.getElementById('h').textContent=pad(h);
+      document.getElementById('m').textContent=pad(m);
+      document.getElementById('s').textContent=pad(s);
+    },1000);
+  </script>
+</body>
+</html>
